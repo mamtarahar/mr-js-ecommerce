@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+main{
+    background-color: rgb(250, 248, 246);
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.logo{
+    height: 40px;
+    /* border: 1px siold rgb(111, 10, 111); */
+    display: inline-block;
+    padding-right: 34px;
+    
+}
+
+header{
+    /* border: 1px solid red; */
+    display: flex; 
+    padding: 20px 40px;
+}
+.nav{
+    /* border: 1px solid rgb(97, 48, 48); */
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 31px;
+    color: rgb(78, 77, 77);
+
+}
+sup{
+    color: red;
+    font-size: 10px;
+    padding-left: 4px;
+}
+
+.nav input{
+    margin-left: 30px;
+    padding: 10px;
+    width: 380px;
+    color: gray;
+    background-color: rgb(251, 249, 249);
+    border: 1px solid rgb(208, 207, 207);
+}
+
+.titleshort{padding-top: 10px;
+    font-size: 14px;
+    color: rgb(119, 117, 117);
+}
+.title2{
+    color: rgb(119, 117, 117);
+   font-size: 16px;
+}
+
+span{
+    color: black;
+    font-size: 17px;
+}
+
+.container{
+    width: 100%;
+    margin-top: 40px;
+   display: flex;
+}
+.firstbox{
+    width: 15%;
+    font-size: 20px;
+    padding-top: 10px;
+    border: 1px solid rgb(240, 237, 237);
+}
+
+.secondbox{
+    width: 85%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row; 
+    justify-content: space-around;
+    color: rgb(135, 134, 134);
+ }
+
+ .itemsbox{
+    width: 210px;
+    padding-bottom: 30px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 300px;
+ }
+
+.photo{
+    width: 200px;
+    height: 280px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;  
+}
+
+.name, .offer{
+    color: black;
+    font-weight: 400;
+}
+
+.btn{
+    font-size: 20px;
+    padding: 5px;
+    cursor: pointer;
+    color: brown;
+    /* background-color: brown;border-radius: 12px; */
+}
+
