@@ -3,40 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Myntra</title>
+    <meta name="theme-color" content="#ffffff">
+    <title>Myntra | Girls' Dresses</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="announcement">Little looks, big smiles <span>·</span> Discover the girls' dress edit</div>
     <header>
-        <img src="https://logos-world.net/wp-content/uploads/2021/02/New-Myntra-Logo.png" class="logo">
-        <div class="nav">MEN</div>
-        <div class="nav">WOMEN</div>
-        <div class="nav">KIDS</div>
-        <div class="nav">HOME</div>
-        <div class="nav">GENZ</div>  
-        <div class="nav">STUDIO<sup>NEW</sup></div>
-
-        <div class="nav"><input type="search" placeholder="Search"></div>
-
-        
+        <a class="brand" href="#" aria-label="Myntra home">
+            <img src="https://logos-world.net/wp-content/uploads/2021/02/New-Myntra-Logo.png" class="logo" alt="Myntra">
+        </a>
+        <nav class="mainnav" aria-label="Main navigation">
+            <div class="nav">MEN</div>
+            <div class="nav">WOMEN</div>
+            <div class="nav">KIDS</div>
+            <div class="nav">HOME</div>
+            <div class="nav">GENZ</div>
+            <div class="nav studio">STUDIO<sup>NEW</sup></div>
+        </nav>
+        <label class="searchbox">
+            <span class="searchicon" aria-hidden="true">⌕</span>
+            <input type="search" placeholder="Search girls' dresses and more" aria-label="Search products">
+        </label>
+        <div class="headerlinks"><span>♡ <small>Wishlist</small></span><span>♙ <small>Profile</small></span><span>▱ <small>Bag</small></span></div>
     </header>
     <main>
-        <div class="titleshort">Home / Clothing / <span> Dresses</span></div>
-        <div class="title2"><span> Dresses</span> - 78908 items</div>
-   
-     
-
-
-     <div class="container">
-          <div class="firstbox">Categories </div>
-            
-          <div class="secondbox"> </div>  
-   </div>
-    
+        <div class="titleshort">Home <b>/</b> Kids <b>/</b> <span>Girls' dresses</span></div>
+        <section class="collectionhead">
+            <div>
+                <p class="eyebrow">THE LITTLE STYLE EDIT</p>
+                <h1>Girls' dresses <span>— 20 styles</span></h1>
+                <p class="collectioncopy">Bright prints, soft fabrics, and twirl-ready favorites for play days, parties, and every little adventure.</p>
+            </div>
+            <div class="sortlabel">Sort by <strong>Recommended <span>⌄</span></strong></div>
+        </section>
+        <div class="container">
+            <aside class="firstbox">
+                <div class="filterheading"><h2>Shop by style</h2><span>✳</span></div>
+                <div class="categorylist">
+                    <div>Everyday dresses <span>›</span></div>
+                    <div>Floral dresses <span>›</span></div>
+                    <div>Party dresses <span>›</span></div>
+                    <div>Summer dresses <span>›</span></div>
+                    <div>Special occasion <span>›</span></div>
+                </div>
+                <div class="sidebar-note"><span class="noteicon">✦</span><p>Easy-to-love colors and comfy fits, made for all the fun in her day.</p></div>
+            </aside>
+            <section class="secondbox" aria-label="Girls' dresses"></section>
+        </div>
     </main>
-
-
-
     <script src="script.js"></script>
 </body>
 </html>
